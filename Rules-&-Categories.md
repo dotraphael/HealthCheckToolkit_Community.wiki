@@ -1,4 +1,7 @@
 The HealthCheck contain over 400 rules that have been categorised in the following table:
+
+***
+
 Category                                           Count
 -------------------------------------------------- -----
 Server Connectivity and Performance                30
