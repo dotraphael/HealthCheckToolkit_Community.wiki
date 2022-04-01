@@ -27,3 +27,4 @@ The HealthCheck contain over 400 rules that have been categorised in the followi
 | Devices | 35 |
 | Compliance Settings | 6 |
 | **March/2022 - Total** |  413 |
+
